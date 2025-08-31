@@ -1,0 +1,140 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Internships | Sakshi Nikumbhe</title>
+  <link rel="stylesheet" href="style.css">
+  <style>
+    body {
+      font-family: Arial, sans-serif;
+      margin: 0;
+      padding: 0;
+      background-color: #f8f9fa;
+    }
+
+    /* Navbar */
+    header {
+      background-color: #006666;
+      padding: 20px;
+      text-align: center;
+      color: white;
+      font-size: 28px;
+      font-weight: bold;
+    }
+    nav {
+      background-color: #007777;
+      display: flex;
+      justify-content: center;
+      gap: 30px;
+      padding: 12px 0;
+    }
+    nav a {
+      color: white;
+      text-decoration: none;
+      font-size: 16px;
+      font-weight: 500;
+      transition: 0.3s;
+    }
+    nav a:hover {
+      color: #ffcc00;
+    }
+
+    /* Page heading */
+    .heading {
+      text-align: center;
+      color: #006666;
+      margin: 30px 0 20px;
+      font-size: 28px;
+      font-weight: bold;
+    }
+
+    /* Internship cards */
+    .internship-container {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(320px, 1fr));
+      gap: 20px;
+      padding: 20px 40px;
+      max-width: 1200px;
+      margin: auto;
+    }
+    .internship-card {
+      background-color: white;
+      padding: 20px;
+      border-radius: 12px;
+      box-shadow: 0 4px 12px rgba(0, 0, 0, 0.1);
+      transition: transform 0.3s ease, box-shadow 0.3s ease;
+    }
+    .internship-card:hover {
+      transform: translateY(-5px);
+      box-shadow: 0 6px 16px rgba(0, 0, 0, 0.2);
+    }
+    .internship-title {
+      font-size: 20px;
+      font-weight: bold;
+      color: #006666;
+      margin-bottom: 5px;
+    }
+    .internship-role {
+      font-size: 16px;
+      color: #333;
+      margin-bottom: 8px;
+      font-weight: 500;
+    }
+    .description {
+      font-size: 14px;
+      color: #444;
+      line-height: 1.5;
+      margin-bottom: 10px;
+    }
+    .tech-stack {
+      font-size: 13px;
+      color: #006666;
+      font-weight: bold;
+    }
+  </style>
+</head>
+<body>
+  <header>Sakshi Nikumbhe</header>
+
+  <nav>
+    <a href="index.html">Home</a>
+    <a href="skills.html">Skills</a>
+    <a href="projects.html">Projects</a>
+    <a href="internships.html" style="color: #ffcc00;">Internships</a>
+    <a href="contact.html">Contact</a>
+  </nav>
+
+  <h2 class="heading">My Internships</h2>
+
+  <div class="internship-container">
+    <!-- Internship 1 -->
+    <div class="internship-card">
+      <div class="internship-title">TechnoHack</div>
+      <div class="internship-role">Java Developer Intern | jun 2023 – Jul 2023</div>
+      <div class="description">
+        Worked on core Java concepts and implemented mini applications to enhance backend programming and debugging skills.
+      </div>
+      <div class="tech-stack">Technologies: Core Java, OOPs, MySQL</div>
+    </div>
+
+    <div class="internship-card">
+      <div class="internship-title">Pantech eLearning, Hyderabad</div>
+      <div class="internship-role">Internet of Things Intern | Sept 2024 – Nov 2024</div>
+      <div class="description">
+        Learned IoT fundamentals and developed small prototypes integrating sensors and controllers for basic automation systems.
+      </div>
+      <div class="tech-stack">Technologies: Arduino, Python, IoT Sensors</div>
+    </div>
+
+    <div class="internship-card">
+      <div class="internship-title">Cognifyz Technologies</div>
+      <div class="internship-role">Software Development Intern | Jul 2025 – Aug 2025</div>
+      <div class="description">
+        Collaborating on software development tasks, including building and debugging features, testing modules, and enhancing code quality for live projects, improving efficiency and learning full-stack development concepts.
+      </div>
+      <div class="tech-stack">Technologies: java, SQL, File handlng,  </div>
+    </div>
+  </div>
+</body>
+</html>
